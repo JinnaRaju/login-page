@@ -1,0 +1,5 @@
+{
+  "name": "Modern Auth UI",
+  "description": "A sleek, modern, and fully functional login and sign-up user interface built with React, TypeScript, and Tailwind CSS. It features a clean design with social login options.",
+  "requestFramePermissions": []
+}
